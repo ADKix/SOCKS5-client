@@ -1,5 +1,5 @@
 ARG ALPINE=3.24.4
-ARG SR=1.14.4
+ARG SR=1.14.8
 
 FROM alpine:${ALPINE}
 LABEL org.opencontainers.image.authors="Axl <https://github.com/ADKix>"
